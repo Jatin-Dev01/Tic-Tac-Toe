@@ -3,6 +3,8 @@
 # 🎮 Neon Edition Tic-Tac-Toe
 
 A modern and interactive Tic-Tac-Toe game developed using HTML, CSS, and JavaScript. This project features an attractive neon-themed user interface, smooth animations, and an intelligent computer opponent.
+https://jatin-dev01.github.io/Tic-Tac-Toe/
+https://tic-tac-toe-beta-taupe-80.vercel.app/
 
 ## ✨ Features
 
